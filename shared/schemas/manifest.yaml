@@ -1,0 +1,12 @@
+# Metadata for an external object. The binary itself stays outside Git.
+version: 0.1
+id: ""
+uri: ""
+kind: "text|audio|video|image|dataset|model|archive"
+size_bytes: 0
+sha256: ""
+created_at: ""
+source: ""
+rights: ""
+purpose: ""
+sensitivity: "public|internal|confidential|personal"
