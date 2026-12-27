@@ -1,0 +1,12 @@
+# Canonical minimal shape of the shared board. Values are intentionally human-readable.
+version: 0.1
+situation: ""
+object: ""
+goal: ""
+positions: []
+representations: []
+products: []
+contradictions: []
+decisions: []
+open_questions: []
+last_reflection: ""
