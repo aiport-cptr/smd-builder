@@ -1,0 +1,23 @@
+{
+  "A": {
+    "all": 4,
+    "X": 3,
+    "Y": -7,
+    "attitude": "unknown",
+    "request": ["complete:1", "complete:2", "split:1", "split:2"]
+  },
+  "B": {
+    "all": -4,
+    "X": 3,
+    "Y": -7,
+    "attitude": "declined",
+    "request": []
+  },
+  "C": {
+    "all": null,
+    "X": null,
+    "Y": null,
+    "attitude": "unknown",
+    "request": ["complete:1", "complete:2", "split:1", "split:2"]
+  }
+}
