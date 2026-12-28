@@ -1,0 +1,4 @@
+{
+  "with_breakdown":{"D":{"X":[true,true],"Y":[false,true]}},
+  "without_breakdown":{"D":{"X":[true,false],"Y":[false,false]}}
+}
