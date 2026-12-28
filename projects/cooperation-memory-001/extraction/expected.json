@@ -1,0 +1,5 @@
+{
+  "A": {"all":[false,true], "X":[true,true], "Y":[false,true]},
+  "B": {"all":[true,true], "X":[true,true], "Y":[true,true]},
+  "C": {"all":[false,true], "X":[true,false], "Y":[false,false]}
+}
