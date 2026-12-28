@@ -1,0 +1,5 @@
+{
+  "A": {"all":null, "X":3, "Y":null, "request":["complete:Y:2"], "attitude":"unknown"},
+  "B": {"all":-4, "X":3, "Y":-7, "request":[], "attitude":"unknown"},
+  "C": {"all":null, "X":null, "Y":null, "request":["complete:Y:2","split:1","split:2"], "attitude":"unknown"}
+}
